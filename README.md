@@ -1,6 +1,9 @@
 # Real Manufacturing Data Project 
 Build an End-to-End manufacturing data project, from data storage and analytics to visualizations
 
+> ⚠️ **Advertisement:** 
+> This project was developed for educational and learning purposes and is currently undergoing review and optimization. Please note that the SQL and Python code, and the structure in Tableau offer opportunities for improvement.
+
 ## 📂 Repository Structure
 ```
 manufacturing-data-project/
