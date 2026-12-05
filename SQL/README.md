@@ -1,4 +1,4 @@
-## 📋 📊 SQL (Preparación y Análisis de los Datos)
+## 📋 📊 SQL
 - **Data Source**: Data is imported from an .xlsx file.
 - **Data Quality**: Clean and prepare data before analysis.
 - **Documentation**: Show clear documentation of the model for the users.
