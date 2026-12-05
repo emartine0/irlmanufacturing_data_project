@@ -23,11 +23,14 @@ manufacturing-data-project/
 |   └── README.md                            # SQL project overview
 |
 ├── Tableau/
-|   ├── manufacturing_dashboard.jpg          # Screenshot of the dashboard
-|   ├── manufacturing_dashboard.twbx         # Tableau workfile
-|   ├── manufacturing_data.csv               # Dataset used for visualization
-|   ├── user_requirements.md                 # Final user requirements
-|   └── README.md                            # Tableau project overview and link to the dashboard
+|   ├── M1_Dashboard.jpg            # M1_Dashboard Screnshot
+|   ├── M2_Dashboard.jpg
+|   ├── IRL_Manufacturing.twbx      # M1 Tableau workbook file
+|   ├── IRL_Manufacturing_2.twbx
+|   ├── nonzero_data_machine1.csv   # M1 dataset for visualization
+|   ├── nonzero_data_machine2.csv
+|   ├── historia_usuario.md         # Final user requirements
+|   └── README.md                   # Project overview
 |
 ├── Python/
 |   ├── requirements.txt                     # Required libraries to install
