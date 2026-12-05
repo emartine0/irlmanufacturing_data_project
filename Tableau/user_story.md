@@ -42,8 +42,8 @@ Compare quality and availability performance by different shift for the current 
 ### Dashboard Dynamic
 
 -The dashboard should allow users to check historical data by offering them the flexibility to select any desired year.
--Provide users with the ability to navigate between dashboards easily (machine 1 and 2)
--Make the charts and graphs interactive, enabling users to filter data using the charts
+-Provide users with the ability to navigate between dashboards easily (machine 1 and 2).
+-Make the charts and graphs interactive, enabling users to filter data using the charts.
 
 ### Data Filters
 
