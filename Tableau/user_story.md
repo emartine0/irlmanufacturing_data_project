@@ -31,9 +31,9 @@ Compare quality and availability performance by different shift for the current 
 
 #### Weekly Trends for Defective Pieces and Machine Breakdowntime
 
--Present weekly quality and availability for the current year
--Display the average weekly values
--Highlight weeks that are above and below the average to draw attention quality and availability performance.
+- Present weekly quality and availability for the current year
+- Display the average weekly values
+- Highlight weeks that are above and below the industry average to draw attention quality and availability performance.
 
 ---
 
@@ -41,9 +41,9 @@ Compare quality and availability performance by different shift for the current 
 
 ### Dashboard Dynamic
 
--The dashboard should allow users to check historical data by offering them the flexibility to select any desired year.
--Provide users with the ability to navigate between dashboards easily (machine 1 and 2).
--Make the charts and graphs interactive, enabling users to filter data using the charts.
+- The dashboard should allow users to check historical data by offering them the flexibility to select any desired year.
+- Provide users with the ability to navigate between dashboards easily (machine 1 and 2).
+- Make the charts and graphs interactive, enabling users to filter data using the charts.
 
 ### Data Filters
 
