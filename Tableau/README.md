@@ -6,7 +6,7 @@
 - **Weekly trends**
 ---
 
-## 🖥️ Enlace Interactivo al Tablero en Tableau Public
+## 🖥️ Links to the interactive dashboards in Tableau Public
 ![M1_Dashboard Preview](M1_Dashboard.jpg)
 https://tinyurl.com/bd5d6f
 
@@ -14,7 +14,7 @@ https://tinyurl.com/bd5d6f
 https://tinyurl.com/wfwadjsh
 ---
 
-## 📂 Estructura
+## 📂 Structure
 ```
 Tableau/
 ├── M1_Dashboard.jpg            # M1_Dashboard Screnshot
