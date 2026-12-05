@@ -1,3 +1,9 @@
+## 📊 Python
+- **Exploratory Data Analysis of M1 & M2**
+- **Hypothesis Testing for conjectures derived from EDA**
+- **Conclusions**
+---
+
 ## 📂 Structure
 ```
 ├── Python/
