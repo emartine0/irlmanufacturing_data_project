@@ -1,5 +1,5 @@
 ## 📈 Tableau (Viz)
-- **Interactive Dashboard machine performance**
+- **Interactive dashboard of machine performance**
 - **KPIs of quality and availability**
 - **Temporal analysis**
 - **Shift comparisons**
